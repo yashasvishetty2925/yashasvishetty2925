@@ -1,13 +1,15 @@
 <div align="center">
 
-  <!-- Modern Angled Slice Banner (No Wave) -->
-  <img src="https://capsule-render.vercel.app/api?type=slice&color=0:090D16,50:1E293B,100:0284C7&height=175&section=header&text=Hi%20I'm%20Yashasvi&fontSize=44&fontColor=FFFFFF&fontAlign=48&fontAlignY=42&desc=Java%20%26%20DSA%20Enthusiast%20%E2%80%A2%20Software%20Developer%20%E2%80%A2%20Problem%20Solver&descSize=16&descAlign=48&descAlignY=68&animation=fadeIn" width="100%" alt="Header Banner" />
+  <!-- Fixed Header Banner -->
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12&height=160&section=header&text=Hi%20I'm%20Yashasvi&fontSize=42&fontColor=FFFFFF&animation=fadeIn" width="100%" alt="Header Banner" />
 
   <br>
 
-  <!-- Typing Tagline -->
+  <!-- Subtitle & Typing Tagline -->
+  <h3>Java &amp; DSA Enthusiast • Software Developer • Problem Solver</h3>
+
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=0284C7&center=true&vCenter=true&width=600&lines=Open+to+Collaboration+%26+Internships;Turning+Ideas+into+Scalable+Code" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=3B82F6&center=true&vCenter=true&width=600&lines=Open+to+Collaboration+%26+Internships;Turning+Ideas+into+Scalable+Code" alt="Typing SVG" />
   </a>
 
   <br><br>
@@ -60,7 +62,3 @@
   </a>
 
   <br><br>
-
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=default&hide_border=false" alt="GitHub Streak" />
-
-</div>

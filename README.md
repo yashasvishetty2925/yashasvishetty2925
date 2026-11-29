@@ -50,19 +50,3 @@
 | <img src="https://skillicons.dev/icons?i=java,c,py,js,ts,html,css" alt="Core and Languages" /> | <img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,nextjs,vite" alt="Development and Frameworks" /> | <img src="https://skillicons.dev/icons?i=git,github,linux,docker,vscode,idea" alt="Tools and Environment" /> |
 
 </div>
-
----
-
-### 📊 GitHub Activity & Stats
-
-<div align="center">
-
-  <a href="https://leetcode.com/u/yashasvi_shetty_/" target="_blank">
-    <img src="https://leetcard.jacoblin.cool/yashasvi_shetty_?theme=light&font=Inter" alt="LeetCode Stats" />
-  </a>
-
-  <br><br>
-
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=yashasvishetty2925&theme=default&hide_border=false" alt="GitHub Streak" />
-
-</div>

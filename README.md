@@ -1,13 +1,13 @@
 <div align="center">
 
-  <!-- Modern Rectangular Gradient Banner (No Wave) -->
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,50:1E3A8A,100:2563EB&height=160&section=header&text=Hi%2C%20I'm%20Yashasvi&fontSize=42&fontColor=FFFFFF&fontAlignY=45&desc=Java%20%26%20DSA%20Enthusiast%20%7C%20Software%20Developer%20%7C%20Problem%20Solver&descSize=16&descAlignY=72&animation=fadeIn" width="100%" alt="Header Banner" />
+  <!-- Modern Angled Slice Banner (No Wave) -->
+  <img src="https://capsule-render.vercel.app/api?type=slice&color=0:090D16,50:1E293B,100:0284C7&height=175&section=header&text=Hi%20I'm%20Yashasvi&fontSize=44&fontColor=FFFFFF&fontAlign=48&fontAlignY=42&desc=Java%20%26%20DSA%20Enthusiast%20%E2%80%A2%20Software%20Developer%20%E2%80%A2%20Problem%20Solver&descSize=16&descAlign=48&descAlignY=68&animation=fadeIn" width="100%" alt="Header Banner" />
 
   <br>
 
   <!-- Typing Tagline -->
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=2563EB&center=true&vCenter=true&width=600&lines=Open+to+Collaboration+%26+Internships;Building+Scalable+Web+%26+Software+Solutions" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=0284C7&center=true&vCenter=true&width=600&lines=Open+to+Collaboration+%26+Internships;Turning+Ideas+into+Scalable+Code" alt="Typing SVG" />
   </a>
 
   <br><br>

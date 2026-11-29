@@ -58,7 +58,11 @@
 <div align="center">
 
   <a href="https://leetcode.com/u/yashasvi_shetty_/" target="_blank">
-    <img src="https://leetcard.jacoblin.cool/yashasvi_shetty_?theme=light&font=Inter&ext=activity" alt="LeetCode Stats" />
+    <img src="https://leetcard.jacoblin.cool/yashasvi_shetty_?theme=light&font=Inter" alt="LeetCode Stats" />
   </a>
 
   <br><br>
+
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=yashasvishetty2925&theme=default&hide_border=false" alt="GitHub Streak" />
+
+</div>

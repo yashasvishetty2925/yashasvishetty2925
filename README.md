@@ -50,3 +50,15 @@
 | <img src="https://skillicons.dev/icons?i=java,c,py,js,ts,html,css" alt="Core and Languages" /> | <img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,nextjs,vite" alt="Development and Frameworks" /> | <img src="https://skillicons.dev/icons?i=git,github,linux,docker,vscode,idea" alt="Tools and Environment" /> |
 
 </div>
+
+---
+
+### 📊 LeetCode Stats
+
+<div align="center">
+
+  <a href="https://leetcode.com/u/yashasvi_shetty_/" target="_blank">
+    <img src="https://leetcard.jacoblin.cool/yashasvi_shetty_?theme=light&font=Inter" alt="LeetCode Stats" />
+  </a>
+
+</div>
